@@ -1,0 +1,415 @@
+/* Цвета сайта: меняй их только здесь, в одном месте */
+:root {
+  --white: #ffffff;       /* чисто белый */
+  --grey: #f1f3f5;        /* мягкий серый */
+  --line: #dde1e5;        /* тонкие линии */
+  --charcoal: #2b2e33;    /* глубокий графит */
+  --muted: #62686e;       /* приглушённый текст */
+  --ice: #bfe6f7;         /* ледяной голубой */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  /* чтобы шапка не закрывала заголовок при переходе по ссылке */
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--charcoal);
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 300;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus {
+  outline: 3px solid var(--charcoal);
+  outline-offset: 4px;
+}
+
+/* ---------- Шапка и меню ---------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 8%;
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  font-weight: 400;
+  font-size: 1.125rem;
+  text-decoration: none;
+}
+
+.nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+}
+
+.nav a {
+  display: block;
+  padding: 4px 0;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.nav a:hover {
+  border-bottom-color: var(--ice);
+}
+
+/* ---------- Заголовки ---------- */
+
+h1,
+h2,
+.hero__lead {
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+h1 {
+  font-size: 10vw;
+  line-height: 1;
+  letter-spacing: -2px;
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 5vw;
+  line-height: 1.1;
+  margin-bottom: 48px;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.3;
+  word-wrap: break-word;
+}
+
+/* ---------- Главный экран ---------- */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  align-items: center;
+  gap: 48px;
+  padding: 80px 8%;
+}
+
+.hero__lead {
+  font-size: 3.5vw;
+  line-height: 1.15;
+}
+
+/* строки слогана идут ступенькой */
+.hero__lead span {
+  display: block;
+}
+
+.hero__lead span:nth-child(2) {
+  padding-left: 6vw;
+}
+
+.hero__lead span:nth-child(3) {
+  padding-left: 12vw;
+}
+
+.hero__sub {
+  max-width: 480px;
+  margin-top: 32px;
+  color: var(--muted);
+}
+
+.hero__photo {
+  margin: 0;
+}
+
+.hero__photo img {
+  width: 100%;
+  border-radius: 50%;
+  /* голубое кольцо вокруг фото */
+  box-shadow: 0 0 0 12px var(--ice);
+}
+
+/* ---------- Секции ---------- */
+
+.section {
+  padding: 96px 8%;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 48px;
+  background: var(--grey);
+}
+
+.about h2 {
+  margin-bottom: 0;
+}
+
+.about__body {
+  max-width: 640px;
+  font-size: 1.3rem;
+  line-height: 1.55;
+}
+
+/* ---------- Навыки ---------- */
+
+.skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.skills li {
+  padding: 28px;
+  background: var(--grey);
+  border-top: 4px solid var(--ice);
+}
+
+.skills h3,
+.projects h3 {
+  margin-bottom: 10px;
+}
+
+.skills p,
+.projects p {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* ---------- Проекты ---------- */
+
+.projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.projects a {
+  display: block;
+  height: 100%;
+  padding: 28px;
+  border: 1px solid var(--line);
+  text-decoration: none;
+}
+
+.projects a:hover {
+  background: var(--ice);
+  border-color: var(--ice);
+}
+
+.projects a:hover p {
+  color: var(--charcoal);
+}
+
+/* ---------- Контакты ---------- */
+
+.contacts {
+  background: var(--charcoal);
+  color: var(--white);
+}
+
+.contacts__list li {
+  margin-bottom: 28px;
+}
+
+.contacts__label {
+  display: block;
+  font-size: 0.9375rem;
+  color: #b8bdc2;
+}
+
+.contacts__list a {
+  font-size: 2rem;
+  line-height: 1.3;
+  word-wrap: break-word;
+  text-decoration: underline;
+  text-decoration-color: var(--ice);
+  text-decoration-thickness: 2px;
+}
+
+.contacts__list a:hover {
+  color: var(--ice);
+}
+
+.contacts a:focus,
+.site-footer a:focus {
+  outline-color: var(--ice);
+}
+
+/* ---------- Подвал ---------- */
+
+.site-footer {
+  padding: 24px 8%;
+  background: var(--charcoal);
+  color: #b8bdc2;
+  font-size: 0.9375rem;
+  border-top: 1px solid #44484e;
+}
+
+/* ---------- Очень широкие экраны ---------- */
+
+@media (min-width: 1200px) {
+  h1 {
+    font-size: 120px;
+  }
+
+  h2 {
+    font-size: 56px;
+  }
+
+  .hero__lead {
+    font-size: 42px;
+  }
+
+  .hero__lead span:nth-child(2) {
+    padding-left: 72px;
+  }
+
+  .hero__lead span:nth-child(3) {
+    padding-left: 144px;
+  }
+
+  .projects {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+/* ---------- Планшет ---------- */
+
+@media (max-width: 900px) {
+  .skills {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .section {
+    padding: 72px 6%;
+  }
+
+  .site-header,
+  .hero,
+  .site-footer {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+}
+
+/* ---------- Телефон ---------- */
+
+@media (max-width: 700px) {
+  body {
+    font-size: 1rem;
+  }
+
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 12px 20px;
+  }
+
+  .nav ul {
+    gap: 4px 20px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 40px 20px 56px;
+  }
+
+  /* фото сверху, ниже текст */
+  .hero__photo {
+    order: -1;
+    width: 140px;
+    margin-left: 12px;
+  }
+
+  h1 {
+    font-size: 14vw;
+    margin-bottom: 24px;
+  }
+
+  h2 {
+    font-size: 9vw;
+    margin-bottom: 28px;
+  }
+
+  .hero__lead {
+    font-size: 6.5vw;
+  }
+
+  .hero__lead span:nth-child(2),
+  .hero__lead span:nth-child(3) {
+    padding-left: 0;
+  }
+
+  .section {
+    padding: 56px 20px;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .about h2 {
+    margin-bottom: 0;
+  }
+
+  .about__body {
+    font-size: 1.1rem;
+  }
+
+  .skills,
+  .projects {
+    grid-template-columns: 1fr;
+  }
+
+  .contacts__list a {
+    font-size: 1.35rem;
+  }
+
+  .site-footer {
+    padding: 20px;
+  }
+}
