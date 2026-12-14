@@ -22,11 +22,11 @@ https://saffidev.github.io/visit-card/
 
 Десктопная версия:
 
-![Десктопная версия](screenshots/desktop.png)
+![Десктопная версия](img/desktop.png)
 
 Мобильная версия:
 
-![Мобильная версия](screenshots/mobile.png)
+![Мобильная версия](img/mobile.png)
 
 ## Технологии
 
