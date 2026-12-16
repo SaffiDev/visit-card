@@ -3,15 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SaffiDev: визитка начинающей разработчицы</title>
-  <meta name="description" content="Сайт-визитка SaffiDev. Пишу на C#, Kotlin и C++, учусь веб-разработке.">
+  <title>SaffiDev: C#, Kotlin, C++ и веб</title>
+  <meta name="description" content="Сайт-визитка SaffiDev. Пишу на C#, Kotlin и C++, учусь веб-разработке и облачным технологиям.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SaffiDev: C#, Kotlin, C++ и веб">
+  <meta property="og:description" content="Пишу код для компьютеров, телефонов и веба. Проекты, навыки и контакты.">
+  <meta property="og:image" content="img/avatar.jpg">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232b2e33'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23bfe6f7' font-family='Arial'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
 
 <header class="site-header">
   <a class="logo" href="#home">SaffiDev</a>
@@ -26,7 +33,7 @@
   </nav>
 </header>
 
-<main>
+<main id="main">
 
   <section class="hero" id="home" aria-labelledby="hero-title">
     <div class="hero__text">
@@ -36,10 +43,14 @@
         <span>для компьютеров,</span>
         <span>телефонов и веба</span>
       </p>
-      <p class="hero__sub">Начинающая разработчица. C#, Kotlin, C++ и немного кастомных прошивок.</p>
+      <p class="hero__sub">C#, Kotlin, C++ и немного кастомных прошивок. Учусь, пишу проекты и довожу их до конца.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#projects">Смотреть проекты</a>
+        <a class="btn" href="#contacts">Связаться</a>
+      </div>
     </div>
     <figure class="hero__photo">
-      <img src="img/avatar.jpg" width="600" height="600" alt="Аватар SaffiDev: рисованная девушка с голубыми волосами в защитных очках">
+      <img src="img/avatar.jpg" width="600" height="600" fetchpriority="high" decoding="async" alt="Аватар SaffiDev: рисованный персонаж с голубыми волосами в защитных очках">
     </figure>
   </section>
 
@@ -49,8 +60,10 @@
       <p>
         Учусь на программиста и пишу код на разных языках, от C# и ASP.NET до Kotlin и C++.
         Больше всего мне нравится собирать приложение от начала до конца: от базы данных и логики до интерфейса.
-        Работаю в IDE от JetBrains и привыкла разбираться в проекте сама, читая документацию.
-        В свободное время ставлю на телефоны кастомные прошивки, так проще понять, как устроена система изнутри.
+      </p>
+      <p>
+        Работаю в IDE от JetBrains и люблю разбираться в проекте самостоятельно, по документации.
+        В свободное время ставлю на телефоны кастомные прошивки: так проще понять, как система устроена изнутри.
         Сейчас осваиваю веб-разработку и облачные технологии.
       </p>
     </div>
@@ -93,18 +106,21 @@
         <a href="https://github.com/SaffiDev/FileSearchApp" target="_blank" rel="noopener noreferrer">
           <h3>FileSearchApp</h3>
           <p>Кроссплатформенное приложение для поиска файлов на Avalonia и C#.</p>
+          <span class="projects__more">Открыть на GitHub<span class="visually-hidden"> (в новой вкладке)</span></span>
         </a>
       </li>
       <li>
         <a href="https://github.com/SaffiDev/LifeGameCompose" target="_blank" rel="noopener noreferrer">
           <h3>LifeGameCompose</h3>
           <p>Игра "Жизнь" на Kotlin и Jetpack Compose.</p>
+          <span class="projects__more">Открыть на GitHub<span class="visually-hidden"> (в новой вкладке)</span></span>
         </a>
       </li>
       <li>
         <a href="https://github.com/SaffiDev/TextAnalyzer" target="_blank" rel="noopener noreferrer">
           <h3>TextAnalyzer</h3>
           <p>Анализатор текста на C#.</p>
+          <span class="projects__more">Открыть на GitHub<span class="visually-hidden"> (в новой вкладке)</span></span>
         </a>
       </li>
     </ul>
@@ -132,6 +148,7 @@
 
 <footer class="site-footer">
   <p>© 2026 SaffiDev</p>
+  <a href="#home">Наверх</a>
 </footer>
 
 </body>
