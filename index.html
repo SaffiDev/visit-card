@@ -3,38 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SaffiDev: C#, Kotlin, C++ и веб</title>
-  <meta name="description" content="Сайт-визитка SaffiDev. Пишу на C#, Kotlin и C++, учусь веб-разработке и облачным технологиям.">
-  <meta name="theme-color" content="#ffffff">
+  <script>document.documentElement.classList.add('js')</script>
+  <title>SaffiDev | Портфолио: C#, ASP.NET Core, Kotlin, C++, React, веб-разработка</title>
+  <meta name="description" content="Портфолио SaffiDev: проекты на C#, ASP.NET Core, Kotlin и C++, навыки frontend и backend, React, Docker, Terraform. Учусь веб-разработке и DevOps.">
+  <meta name="keywords" content="SaffiDev, портфолио программиста, сайт-визитка, frontend, backend, C#, ASP.NET Core, Entity Framework Core, Kotlin, Jetpack Compose, C++, React, TypeScript, Blazor, Docker, Terraform, GitHub Pages">
+  <meta name="author" content="SaffiDev">
+  <meta name="theme-color" content="#1b1e23">
+  <link rel="canonical" href="https://saffidev.github.io/visit-card/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SaffiDev: C#, Kotlin, C++ и веб">
-  <meta property="og:description" content="Пишу код для компьютеров, телефонов и веба. Проекты, навыки и контакты.">
-  <meta property="og:image" content="img/avatar.jpg">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232b2e33'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23bfe6f7' font-family='Arial'%3ES%3C/text%3E%3C/svg%3E">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://saffidev.github.io/visit-card/">
+  <meta property="og:title" content="SaffiDev | Портфолио: C#, ASP.NET Core, Kotlin, C++, React">
+  <meta property="og:description" content="Проекты, навыки frontend и backend, контакты. Пишу код для компьютеров, телефонов и веба.">
+  <meta property="og:image" content="https://saffidev.github.io/visit-card/img/avatar.jpg">
+  <meta property="og:image:alt" content="Аватар SaffiDev: рисованный персонаж с голубыми волосами в защитных очках">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231b1e23'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23bfe6f7' font-family='Arial'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "SaffiDev",
+      "url": "https://saffidev.github.io/visit-card/",
+      "image": "https://saffidev.github.io/visit-card/img/avatar.jpg",
+      "jobTitle": "Software developer",
+      "description": "Программирование на C#, ASP.NET Core, Kotlin и C++. Изучаю веб-разработку, React, облачные технологии и DevOps.",
+      "email": "mailto:saffi.dev@atomicmail.io",
+      "sameAs": ["https://github.com/SaffiDev", "https://t.me/HypnoDancer24"],
+      "knowsAbout": ["C#", "ASP.NET Core MVC", "Entity Framework Core", "Kotlin", "Jetpack Compose", "C++", "HTML", "CSS", "JavaScript", "TypeScript", "React", "Blazor", "Docker", "Terraform", "Git"]
+    }
+  </script>
 </head>
 <body>
-
 <a class="skip-link" href="#main">Перейти к содержимому</a>
 
 <header class="site-header">
   <a class="logo" href="#home">SaffiDev</a>
-  <nav class="nav" aria-label="Основное меню">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+    <span class="nav-toggle__icon" aria-hidden="true"></span>
+    <span>Меню</span>
+  </button>
+  <nav class="nav" id="site-nav" aria-label="Основное меню">
     <ul>
       <li><a href="#home">Главное</a></li>
       <li><a href="#about">О себе</a></li>
       <li><a href="#skills">Навыки</a></li>
       <li><a href="#projects">Проекты</a></li>
+      <li><a href="#now">Учусь</a></li>
       <li><a href="#contacts">Контакты</a></li>
     </ul>
   </nav>
 </header>
 
 <main id="main">
-
   <section class="hero" id="home" aria-labelledby="hero-title">
     <div class="hero__text">
       <h1 id="hero-title">SaffiDev</h1>
@@ -43,7 +68,7 @@
         <span>для компьютеров,</span>
         <span>телефонов и веба</span>
       </p>
-      <p class="hero__sub">C#, Kotlin, C++ и немного кастомных прошивок. Учусь, пишу проекты и довожу их до конца.</p>
+      <p class="hero__sub">Frontend и backend, мобильные и десктопные приложения. C#, ASP.NET Core, Kotlin, C++, React, Docker.</p>
       <div class="hero__actions">
         <a class="btn btn--primary" href="#projects">Смотреть проекты</a>
         <a class="btn" href="#contacts">Связаться</a>
@@ -54,80 +79,222 @@
     </figure>
   </section>
 
+  <section class="marquee" aria-label="Технологии, с которыми я работаю">
+    <ul class="marquee__track"><li>C#</li><li>ASP.NET Core</li><li>Kotlin</li><li>C++</li><li>Jetpack Compose</li><li>TypeScript</li><li>Docker</li><li>Terraform</li><li>Git</li></ul>
+    <ul class="marquee__track" aria-hidden="true"><li>C#</li><li>ASP.NET Core</li><li>Kotlin</li><li>C++</li><li>Jetpack Compose</li><li>TypeScript</li><li>Docker</li><li>Terraform</li><li>Git</li></ul>
+  </section>
+
   <section class="section about" id="about" aria-labelledby="about-title">
     <h2 id="about-title">О себе</h2>
     <div class="about__body">
       <p>
-        Учусь на программиста и пишу код на разных языках, от C# и ASP.NET до Kotlin и C++.
-        Больше всего мне нравится собирать приложение от начала до конца: от базы данных и логики до интерфейса.
+        Учусь на программиста и разрабатываю приложения на C#, Kotlin и C++: от серверной части на ASP.NET Core и баз данных до интерфейса. Больше всего мне нравится собирать продукт от начала до конца.
       </p>
       <p>
-        Работаю в IDE от JetBrains и люблю разбираться в проекте самостоятельно, по документации.
-        В свободное время ставлю на телефоны кастомные прошивки: так проще понять, как система устроена изнутри.
-        Сейчас осваиваю веб-разработку и облачные технологии.
+        Работаю в IDE от JetBrains, люблю разбираться в проекте самостоятельно, по документации. В свободное время ставлю на телефоны кастомные прошивки: так проще понять, как система устроена изнутри. Сейчас осваиваю веб-разработку, React, облачные технологии и DevOps.
       </p>
+      <dl class="facts">
+        <dt>Учусь</dt>
+        <dd>В колледже, по программированию</dd>
+        <dt>Основные языки</dt>
+        <dd>C#, Kotlin, C++</dd>
+        <dt>Платформы</dt>
+        <dd>Десктоп, Android, веб</dd>
+        <dt>Сейчас изучаю</dt>
+        <dd>React, Blazor, облака, DevOps, машинное обучение</dd>
+        <dt>Увлечение</dt>
+        <dd>Кастомные прошивки для телефонов</dd>
+      </dl>
     </div>
   </section>
 
   <section class="section" id="skills" aria-labelledby="skills-title">
     <h2 id="skills-title">Навыки</h2>
-    <ul class="skills">
+    <div class="skill-groups">
+      <article class="skill-group" aria-labelledby="front-title">
+        <header class="skill-group__head">
+          <img src="img/frontend.svg" width="320" height="200" alt="" loading="lazy">
+          <div>
+            <h3 id="front-title">Frontend</h3>
+            <p>Интерфейсы, которые видит пользователь: сайты, мобильные и десктопные приложения.</p>
+          </div>
+        </header>
+        <ul class="skill-list">
+          <li class="skill" tabindex="0">
+            <span class="skill__name">HTML5</span>
+            <span class="skill__desc">Семантическая верстка, доступность, основа для SEO</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">CSS и SCSS</span>
+            <span class="skill__desc">Адаптивная верстка, Grid, Flexbox, переменные</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">JavaScript</span>
+            <span class="skill__desc">Работа с DOM и событиями, интерактив на странице</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">TypeScript</span>
+            <span class="skill__desc">Типизация поверх JavaScript для надежного кода</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">React <span class="skill__badge">Изучаю</span></span>
+            <span class="skill__desc">Компоненты и хуки для интерактивных интерфейсов</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">Blazor <span class="skill__badge">Изучаю</span></span>
+            <span class="skill__desc">Веб-интерфейсы на C# вместо JavaScript</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">Jetpack Compose</span>
+            <span class="skill__desc">Декларативный интерфейс Android-приложений на Kotlin</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">WPF</span>
+            <span class="skill__desc">Десктопные окна на XAML</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="skill-group skill-group--back" aria-labelledby="back-title">
+        <header class="skill-group__head">
+          <img src="img/backend.svg" width="320" height="200" alt="" loading="lazy">
+          <div>
+            <h3 id="back-title">Backend и инфраструктура</h3>
+            <p>Логика, данные и развертывание, которые работают за кадром.</p>
+          </div>
+        </header>
+        <ul class="skill-list">
+          <li class="skill" tabindex="0">
+            <span class="skill__name">C#</span>
+            <span class="skill__desc">Основной язык для приложений и серверной части</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">ASP.NET Core MVC</span>
+            <span class="skill__desc">Веб-приложения по шаблону MVC, маршруты, роли</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">Entity Framework Core</span>
+            <span class="skill__desc">Работа с базой данных через ORM, миграции</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">C++</span>
+            <span class="skill__desc">Консольные приложения, сети, многопоточность</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">Kotlin</span>
+            <span class="skill__desc">Язык для Android-приложений и серверной логики</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">Java</span>
+            <span class="skill__desc">Объектно-ориентированное программирование</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">Docker <span class="skill__badge">Основы</span></span>
+            <span class="skill__desc">Контейнеры: запуск приложения в изолированной среде</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">Terraform <span class="skill__badge">Основы</span></span>
+            <span class="skill__desc">Облачная инфраструктура, описанная кодом</span>
+          </li>
+          <li class="skill" tabindex="0">
+            <span class="skill__name">Git и GitHub</span>
+            <span class="skill__desc">Ветки, коммиты, публикация на GitHub Pages</span>
+          </li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Проекты</h2>
+    <ul class="projects">
       <li>
-        <h3>C# и .NET</h3>
-        <p>ASP.NET Core MVC, WPF, Entity Framework Core</p>
+        <a class="project" href="https://github.com/SaffiDev/LifeGameCompose" target="_blank" rel="noopener noreferrer">
+          <img class="project__cover" src="img/cover-life.svg" width="640" height="400" alt="Поле игры Жизнь с живыми клетками и планером" loading="lazy">
+          <div class="project__body">
+            <h3>LifeGameCompose</h3>
+            <p>Игра "Жизнь" для Android: клеточный автомат с декларативным интерфейсом.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Android</li></ul>
+            <span class="project__more">Открыть на GitHub<span class="visually-hidden"> (в новой вкладке)</span></span>
+          </div>
+        </a>
       </li>
       <li>
-        <h3>Мобильная разработка</h3>
-        <p>Kotlin, Jetpack Compose, Java</p>
+        <a class="project" href="https://github.com/SaffiDev/TextAnalyzer" target="_blank" rel="noopener noreferrer">
+          <img class="project__cover" src="img/cover-textanalyzer.svg" width="640" height="400" alt="Текст с выделенными словами и диаграмма статистики" loading="lazy">
+          <div class="project__body">
+            <h3>TextAnalyzer</h3>
+            <p>Анализатор текста: разбирает текст и считает по нему статистику.</p>
+            <ul class="tags"><li>C#</li><li>Анализ текста</li></ul>
+            <span class="project__more">Открыть на GitHub<span class="visually-hidden"> (в новой вкладке)</span></span>
+          </div>
+        </a>
       </li>
       <li>
-        <h3>C++</h3>
-        <p>Консольные приложения, сети, многопоточность</p>
-      </li>
-      <li>
-        <h3>Веб</h3>
-        <p>HTML, CSS, SCSS, JavaScript, TypeScript</p>
-      </li>
-      <li>
-        <h3>Инструменты</h3>
-        <p>Git, GitHub, GitHub Pages, IDE от JetBrains</p>
-      </li>
-      <li>
-        <h3>Облака и DevOps</h3>
-        <p>Учебный опыт: Terraform, основы Docker</p>
+        <a class="project" href="https://github.com/SaffiDev/visit-card" target="_blank" rel="noopener noreferrer">
+          <img class="project__cover" src="img/cover-vizitka.svg" width="640" height="400" alt="Макет страницы сайта-визитки в окне браузера" loading="lazy">
+          <div class="project__body">
+            <h3>Сайт-визитка</h3>
+            <p>Этот сайт: адаптивная верстка без фреймворков, публикация на GitHub Pages.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul>
+            <span class="project__more">Открыть на GitHub<span class="visually-hidden"> (в новой вкладке)</span></span>
+          </div>
+        </a>
       </li>
     </ul>
   </section>
 
-  <section class="section" id="projects" aria-labelledby="projects-title">
-    <h2 id="projects-title">Проекты</h2>
-    <ul class="projects">
+  <section class="section" id="now" aria-labelledby="now-title">
+    <h2 id="now-title">Чему учусь</h2>
+    <ul class="learn">
       <li>
-        <a href="https://github.com/SaffiDev/FileSearchApp" target="_blank" rel="noopener noreferrer">
-          <h3>FileSearchApp</h3>
-          <p>Кроссплатформенное приложение для поиска файлов на Avalonia и C#.</p>
-          <span class="projects__more">Открыть на GitHub<span class="visually-hidden"> (в новой вкладке)</span></span>
-        </a>
+        <h3>Frontend-фреймворки</h3>
+        <p>Компонентный подход к интерфейсам: React на TypeScript и Blazor на C#.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>Blazor</li></ul>
       </li>
       <li>
-        <a href="https://github.com/SaffiDev/LifeGameCompose" target="_blank" rel="noopener noreferrer">
-          <h3>LifeGameCompose</h3>
-          <p>Игра "Жизнь" на Kotlin и Jetpack Compose.</p>
-          <span class="projects__more">Открыть на GitHub<span class="visually-hidden"> (в новой вкладке)</span></span>
-        </a>
+        <h3>Backend на ASP.NET</h3>
+        <p>Веб-приложения, работа с базами данных, авторизация и роли.</p>
+        <ul class="tags"><li>ASP.NET Core</li><li>EF Core</li></ul>
       </li>
       <li>
-        <a href="https://github.com/SaffiDev/TextAnalyzer" target="_blank" rel="noopener noreferrer">
-          <h3>TextAnalyzer</h3>
-          <p>Анализатор текста на C#.</p>
-          <span class="projects__more">Открыть на GitHub<span class="visually-hidden"> (в новой вкладке)</span></span>
-        </a>
+        <h3>Облака и DevOps</h3>
+        <p>Инфраструктура как код и контейнеры: от описания серверов до запуска приложения.</p>
+        <ul class="tags"><li>Terraform</li><li>Docker</li></ul>
+      </li>
+      <li>
+        <h3>Машинное обучение</h3>
+        <p>Базовые понятия и термины: как устроены модели и где их применяют.</p>
+        <ul class="tags"><li>ML</li><li>Основы</li></ul>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section approach" id="approach" aria-labelledby="approach-title">
+    <h2 id="approach-title">Как я работаю</h2>
+    <ul class="steps">
+      <li>
+        <h3>Начинаю с основы</h3>
+        <p>Сначала продумываю данные и логику, потом строю интерфейс.</p>
+      </li>
+      <li>
+        <h3>Читаю документацию</h3>
+        <p>Стараюсь разобраться в технологии самостоятельно, а уже потом ищу готовые решения.</p>
+      </li>
+      <li>
+        <h3>Храню всё в Git</h3>
+        <p>Проекты лежат на GitHub, изменения идут понятными коммитами.</p>
+      </li>
+      <li>
+        <h3>Довожу до результата</h3>
+        <p>Проект должен запускаться и работать, а не оставаться заготовкой.</p>
       </li>
     </ul>
   </section>
 
   <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
     <h2 id="contacts-title">Контакты</h2>
+    <p class="contacts__intro">Есть вопрос по проектам или хочется что-то обсудить? Пишите на почту или в Telegram.</p>
     <ul class="contacts__list">
       <li>
         <span class="contacts__label">Почта</span>
@@ -141,15 +308,41 @@
         <span class="contacts__label">Telegram</span>
         <a href="https://t.me/HypnoDancer24" target="_blank" rel="noopener noreferrer">t.me/HypnoDancer24</a>
       </li>
+      <li>
+        <span class="contacts__label">Max</span>
+        <a href="https://max.ru/u/f9LHodD0cOLFUuo7A-ZL_kAnDAiXHUeObbhaDqiFXrRrjkw7Nef8QbTqfVg" target="_blank" rel="noopener noreferrer">max.ru/u/f9LHodD0cOLFUuo7A-ZL_kAnDAiXHUeObbhaDqiFXrRrjkw7Nef8QbTqfVg</a>
+      </li>
     </ul>
   </section>
-
 </main>
 
 <footer class="site-footer">
   <p>© 2026 SaffiDev</p>
-  <a href="#home">Наверх</a>
 </footer>
 
+<a class="fab" href="#home" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 15l8-8 8 8-2 2-6-6-6 6z" fill="currentColor"/></svg>
+</a>
+
+<script>
+  (function () {
+    var btn = document.querySelector('.nav-toggle');
+    var nav = document.getElementById('site-nav');
+    if (!btn || !nav) return;
+    function setOpen(open) {
+      nav.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+    }
+    btn.addEventListener('click', function () {
+      setOpen(btn.getAttribute('aria-expanded') !== 'true');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setOpen(false);
+    });
+  })();
+</script>
 </body>
 </html>
